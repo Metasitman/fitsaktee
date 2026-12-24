@@ -1,4 +1,4 @@
-# FITWISE — Fitness & Nutrition Guide
+# FitSakTee — Fitness & Nutrition Guide
 
 เว็บไซต์ static ภาษาไทย (HTML, CSS, Vanilla JavaScript, Bootstrap 5.3) ไม่มี backend
 

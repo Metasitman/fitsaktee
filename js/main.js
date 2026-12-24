@@ -39,13 +39,13 @@ const FW = (() => {
     document.getElementById('site-header').innerHTML = `
       <a class="skip-link" href="#main">ข้ามไปเนื้อหา</a>
       <nav class="navbar navbar-expand-xl fixed-top"><div class="container">
-        <a class="navbar-brand" href="index.html"><i class="bi bi-activity"></i> FITWISE</a>
+        <a class="navbar-brand" href="index.html"><i class="bi bi-activity"></i> FitSakTee</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="เปิดเมนู"><span class="navbar-toggler-icon"></span></button>
         <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto">${links}</ul></div>
       </div></nav><div style="height:64px"></div>`;
     document.getElementById('site-footer').innerHTML = `
       <footer class="site-footer"><div class="container"><div class="row g-4">
-        <div class="col-md-5"><h2 class="h5 text-white"><i class="bi bi-activity"></i> FITWISE</h2>
+        <div class="col-md-5"><h2 class="h5 text-white"><i class="bi bi-activity"></i> FitSakTee</h2>
           <p class="small">ความรู้ด้านการออกกำลังกายและโภชนาการเพื่อการศึกษาทั่วไป ไม่ใช่คำแนะนำทางการแพทย์ ผู้มีโรคประจำตัว ตั้งครรภ์ หรือมีความต้องการทางโภชนาการเฉพาะ ควรปรึกษาผู้เชี่ยวชาญ</p></div>
         <div class="col-md-4"><h2 class="h6 text-white">เมนู</h2><div class="row row-cols-2 small">${PAGES.map(([h, l]) => `<div class="col"><a href="${h}">${l}</a></div>`).join('')}</div></div>
         <div class="col-md-3 small"><h2 class="h6 text-white">แหล่งอ้างอิง</h2><p><a href="references.html">ดูรายการอ้างอิงและเครดิตภาพ <i class="bi bi-arrow-right"></i></a></p></div>
